@@ -85,9 +85,10 @@
       document.documentElement.style.overflow = "hidden";
       $(".viewer-close", dlg).focus();
     }
+    const BLANK = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E";
     dlg.addEventListener("close", () => {
       document.documentElement.style.overflow = "";
-      img.removeAttribute("src");
+      img.src = BLANK; img.width = 1; img.height = 1;
       opener?.focus();
     });
     prev.addEventListener("click", () => show(idx - 1));

@@ -82,7 +82,7 @@ const viewer = `
 <dialog class="viewer" aria-labelledby="viewer-title">
   <div class="viewer-frame">
     <div class="viewer-stage">
-      <img class="viewer-img" alt="" decoding="async">
+      <img class="viewer-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" width="1" height="1" alt="" decoding="async">
       <button class="viewer-nav viewer-prev" type="button" aria-label="Previous screenshot"><span aria-hidden="true">←</span></button>
       <button class="viewer-nav viewer-next" type="button" aria-label="Next screenshot"><span aria-hidden="true">→</span></button>
     </div>
