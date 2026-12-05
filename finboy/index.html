@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finboy · a native Jellyfin client for Android</title>
+<meta name="description" content="Finboy is a native Android and Android TV Jellyfin client with offline downloads, a Media3 player and Jellyseerr requests. Download the APK and set it up in five minutes.">
+<meta name="theme-color" content="#110d22">
+<link rel="canonical" href="https://boydotdev.github.io/finboy/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=3e7da0f08e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Finboy · a native Jellyfin client for Android">
+<meta property="og:description" content="Finboy is a native Android and Android TV Jellyfin client with offline downloads, a Media3 player and Jellyseerr requests. Download the APK and set it up in five minutes.">
+<meta property="og:url" content="https://boydotdev.github.io/finboy/">
+<meta property="og:image" content="https://boydotdev.github.io/assets/img/og-finboy.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="page-fin" data-theme="abyss">
+<a class="skip" href="#guide">Skip to the setup guide</a>
+<header class="fin-bar">
+  <a class="fin-back" href="/"><span aria-hidden="true">←</span> boy.dev studio</a>
+  <div class="theme-switch" role="group" aria-label="Page theme">
+    <button type="button" data-theme-set="abyss" aria-pressed="true">Abyss</button>
+    <button type="button" data-theme-set="milk" aria-pressed="false">Milk</button>
+  </div>
+  <a class="fin-gh" href="https://github.com/boydotdev/finboy"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg><span>Source</span></a>
+</header>
+<main id="main">
+  <section class="fin-hero" aria-labelledby="fin-h1">
+    <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="fin-hero-copy">
+      <img class="fin-mascot fin-mascot--big" src="/assets/screenshots/finboy/fin-happy.webp" width="240" height="240" alt="Fin, the Finboy jellyfish">
+      <h1 id="fin-h1">Finboy</h1>
+      <p class="fin-lede">Your Jellyfin library, on your phone and your TV. It streams, it downloads within a storage budget, and it has a squishy jellyfish design.</p>
+      <div class="spot-actions">
+        <a class="btn btn--gel" href="https://github.com/boydotdev/finboy/releases/latest"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg>Download APK (v0.6.0)</a>
+        <a class="btn btn--glass" href="#guide">Friend setup guide <span aria-hidden="true">↓</span></a>
+      </div>
+      <ul class="fin-badges" aria-label="Facts">
+        <li>Android 12+</li><li>Phone + Android TV</li><li>Kotlin · Compose · Media3</li><li>MIT</li><li>No accounts · no analytics · no ads</li>
+      </ul>
+    </div>
+    <div class="spot-phones spot-phones--hero">
+      <button class="phone phone--abyss" type="button" data-open="finboy" data-index="0" aria-label="Inspect the Abyss home screen">
+        <img src="/assets/screenshots/finboy/home-dark.webp" width="646" height="1400" alt="Finboy home screen in the dark Abyss theme" decoding="async">
+        <span class="phone-label">Abyss</span>
+      </button>
+      <button class="phone phone--milk" type="button" data-open="finboy" data-index="1" aria-label="Inspect the Milk home screen">
+        <img src="/assets/screenshots/finboy/home-light.webp" width="646" height="1400" alt="Finboy home screen in the light Milk theme" decoding="async">
+        <span class="phone-label">Milk</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="fin-section" aria-labelledby="gal-title">
+    <div class="fin-section-head"><p class="eyebrow eyebrow--abyss">Gallery</p><h2 id="gal-title">Every screen, up close</h2></div>
+    <div class="rail" tabindex="0" role="region" aria-label="Finboy screenshots, scrollable">
+      <figure class="rail-item"><button class="phone phone--flat" type="button" data-open="finboy" data-index="0" aria-label="Inspect: Home in the Abyss theme"><img src="/assets/screenshots/finboy/home-dark.webp" width="646" height="1400" alt="Home in the Abyss theme" loading="lazy" decoding="async"></button><figcaption>Home in the Abyss theme</figcaption></figure>
+      <figure class="rail-item"><button class="phone phone--flat" type="button" data-open="finboy" data-index="1" aria-label="Inspect: Home in the Milk theme"><img src="/assets/screenshots/finboy/home-light.webp" width="646" height="1400" alt="Home in the Milk theme" loading="lazy" decoding="async"></button><figcaption>Home in the Milk theme</figcaption></figure>
+      <figure class="rail-item"><button class="phone phone--flat" type="button" data-open="finboy" data-index="2" aria-label="Inspect: Movie detail: resume, download, tracks"><img src="/assets/screenshots/finboy/detail-movie.webp" width="646" height="1400" alt="Movie detail: resume, download, tracks" loading="lazy" decoding="async"></button><figcaption>Movie detail: resume, download, tracks</figcaption></figure>
+      <figure class="rail-item"><button class="phone phone--flat" type="button" data-open="finboy" data-index="3" aria-label="Inspect: Download quality with size and free space up front"><img src="/assets/screenshots/finboy/downloads-quality.webp" width="646" height="1400" alt="Download quality with size and free space up front" loading="lazy" decoding="async"></button><figcaption>Download quality with size and free space up front</figcaption></figure>
+      <figure class="rail-item"><button class="phone phone--flat" type="button" data-open="finboy" data-index="4" aria-label="Inspect: Now playing: 10/30 s skips, sleep timer, queue"><img src="/assets/screenshots/finboy/audio-now-playing.webp" width="646" height="1400" alt="Now playing: 10/30 s skips, sleep timer, queue" loading="lazy" decoding="async"></button><figcaption>Now playing: 10/30 s skips, sleep timer, queue</figcaption></figure>
+      <figure class="rail-item"><button class="phone phone--flat" type="button" data-open="finboy" data-index="5" aria-label="Inspect: Jellyseerr discover and requests"><img src="/assets/screenshots/finboy/requests-discover.webp" width="646" height="1400" alt="Jellyseerr discover and requests" loading="lazy" decoding="async"></button><figcaption>Jellyseerr discover and requests</figcaption></figure>
+    </div>
+    <figure class="landscape">
+      <button class="phone phone--land" type="button" data-open="finboy" data-index="6" aria-label="Inspect: Video player with chapter ticks and Skip Intro"><img src="/assets/screenshots/finboy/player-landscape.webp" width="1600" height="739" alt="Video player with chapter ticks and Skip Intro" loading="lazy" decoding="async"></button>
+      <figcaption>Video player: chapter-tick scrubber, Skip Intro, subtitle tracks, picture-in-picture.</figcaption>
+    </figure>
+  </section>
+
+  <section class="fin-section" aria-labelledby="feat-title">
+    <div class="fin-section-head"><p class="eyebrow eyebrow--abyss">What it does</p><h2 id="feat-title">Built for real libraries</h2></div>
+    <ul class="feat-grid">
+      <li><h3>Jellyfin browsing</h3><p>Continue Watching, Next Up, Continue Listening and Recently Added. Library browsing with sorting and filters, search, series and seasons. Cached pages stay browsable offline.</p></li>
+      <li><h3>Media3 player</h3><p>Direct play or transcoding, audio and subtitle tracks, quality presets, trickplay thumbnails, and Skip Intro, Recap and Credits from Jellyfin media segments.</p></li>
+      <li><h3>Downloads on a budget</h3><p>Pick a quality per download and see the size before you commit. Set a storage cap, limit downloads to Wi-Fi and auto-delete watched episodes.</p></li>
+      <li><h3>Audio that resumes</h3><p>Audiobooks and podcasts remember your position on the device, even though Jellyfin doesn't track it for plain audio.</p></li>
+      <li><h3>Jellyseerr requests</h3><p>Optional. Browse trending and upcoming titles, request a movie or a single season, and jump to the item when it arrives.</p></li>
+      <li><h3>Android TV</h3><p>Finboy shows up in the TV launcher with its own banner. No touchscreen needed.</p></li>
+      <li><h3>Several servers</h3><p>Switch between saved accounts. Each server can have a LAN or Tailscale address that Finboy prefers when it's reachable.</p></li>
+      <li><h3>Abyss &amp; Milk</h3><p>Dark violet or light porcelain, or follow the system. Motion can be set to Lively, Calm or Still.</p></li>
+    </ul>
+  </section>
+
+  <section class="fin-section guide" id="guide" aria-labelledby="guide-title">
+    <div class="fin-section-head"><p class="eyebrow eyebrow--abyss">Friend setup guide</p><h2 id="guide-title">From zero to watching in five minutes</h2>
+      <p class="guide-intro">Did a friend share their Jellyfin server with you? Ask them for two things: <b>the server address</b>, and either <b>a username and password</b> or a quick <b>Quick Connect</b> approval. Then:</p></div>
+    <ol class="steps">
+      <li><h3>Download the APK</h3><p>On your Android phone or TV (Android 12 or newer), open the <a href="https://github.com/boydotdev/finboy/releases/latest">latest release</a> and download <code>Finboy-v0.6.0.apk</code>.</p><a class="btn btn--gel btn--sm" href="https://github.com/boydotdev/finboy/releases/latest"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg>Download APK (v0.6.0)</a></li>
+      <li><h3>Install it</h3><p>Open the file. When Android asks, allow your browser or file manager to <b>install unknown apps</b>. To update later, install the newer APK over the top. Your sign-in and downloads are kept.</p></li>
+      <li><h3>Add the server</h3><p>Open Finboy and enter the address your friend gave you, such as <code>https://jellyfin.example.com</code>.</p></li>
+      <li><h3>Sign in</h3><p>Use <b>Quick Connect</b>: Finboy shows a short code, and your friend (or any app where you're already signed in) approves it from the Jellyfin dashboard. A username and password work too.</p></li>
+      <li><h3>Optional: a direct address</h3><p>If you're on the same home network or tailnet as the server, tap <b>Direct / local URL</b> and add its LAN or Tailscale address. Finboy checks that it's the same server, uses it when it's reachable, and falls back to the main address when it isn't.</p></li>
+      <li><h3>Optional: requests</h3><p>If your friend runs Jellyseerr, enter its URL on the <b>Requests</b> tab and sign in with your Jellyfin account to ask for new titles.</p></li>
+    </ol>
+    <div class="guide-split">
+      <div class="addr">
+        <h3>Which addresses work?</h3>
+        <table>
+          <thead><tr><th scope="col">Address</th><th scope="col">Example</th><th scope="col">OK?</th></tr></thead>
+          <tbody>
+            <tr><td>HTTPS, any host</td><td><code>https://jellyfin.example.com</code></td><td class="ok">Yes</td></tr>
+            <tr><td>HTTP on a home network</td><td><code>http://192.168.1.20:8096</code></td><td class="ok">Yes</td></tr>
+            <tr><td>HTTP on Tailscale</td><td><code>http://100.101.102.103:8096</code></td><td class="ok">Yes</td></tr>
+            <tr><td>HTTP on mDNS or localhost</td><td><code>http://jellyfin.local:8096</code></td><td class="ok">Yes</td></tr>
+            <tr><td>HTTP on a public host</td><td><code>http://jellyfin.example.com</code></td><td class="no">No, use HTTPS</td></tr>
+          </tbody>
+        </table>
+        <p class="addr-note">Finboy won't send your password over plain HTTP to a public host. On a LAN or tailnet, plain HTTP is fine.</p>
+      </div>
+      <div class="tips">
+        <h3>Tips</h3>
+        <ul>
+          <li><b>Settings → Download defaults</b> sets the default quality, storage cap, Wi-Fi only and auto-delete for watched items.</li>
+          <li>Downloads play offline from the <b>Downloads</b> tab. Progress syncs when you're back online.</li>
+          <li>If the server sends H.264, Settings explains how its admin can turn on HEVC for downloads about 35–45% smaller. Finboy never changes server settings.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="fin-section meet" aria-labelledby="meet-title">
+    <button class="phone phone--flat meet-shot" type="button" data-open="finboy" data-index="7" aria-label="Inspect: Fin in four moods"><img src="/assets/screenshots/finboy/fin-mascot.webp" width="646" height="1400" alt="Fin in four moods: Float, Swim, Droop and Happy, plus the bead loader" loading="lazy" decoding="async"></button>
+    <div>
+      <p class="eyebrow eyebrow--abyss">Meet Fin</p>
+      <h2 id="meet-title">Float, Swim, Droop, Happy</h2>
+      <p>Fin is the jellyfish who lives in the app. Fin bobs while things load, droops when the server is unreachable, and cheers when a download lands. The jelly design language covers the gel buttons, the glass surfaces and the motion.</p>
+      <div class="spot-actions">
+        <a class="btn btn--gel" href="https://github.com/boydotdev/finboy/releases/latest"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg>Download APK (v0.6.0)</a>
+        <a class="btn btn--glass" href="https://github.com/boydotdev/finboy"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>Read the source</a>
+      </div>
+      <p class="spot-fine">Finboy is an independent project and isn't affiliated with Jellyfin or Jellyseerr.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <p class="foot-mark" aria-hidden="true">boy<span class="dot">.</span>dev</p>
+    <div class="foot-cols">
+      <p class="foot-line">Made by hand. 25 open-source repositories, each under its own license.</p>
+      <nav class="foot-nav" aria-label="Elsewhere">
+        <a href="https://boy.dev">boy.dev <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg></a>
+        <a href="https://github.com/boydotdev">github.com/boydotdev <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg></a>
+        <a href="/finboy/">Finboy guide</a>
+        <a href="/#catalogue">Catalogue</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<dialog class="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-frame">
+    <div class="viewer-stage">
+      <img class="viewer-img" alt="" decoding="async">
+      <button class="viewer-nav viewer-prev" type="button" aria-label="Previous screenshot"><span aria-hidden="true">←</span></button>
+      <button class="viewer-nav viewer-next" type="button" aria-label="Next screenshot"><span aria-hidden="true">→</span></button>
+    </div>
+    <div class="viewer-info">
+      <p class="viewer-meta"><span class="viewer-no"></span><span class="chip"><i class="led"></i><span class="viewer-cat"></span></span></p>
+      <h2 id="viewer-title" class="viewer-title"></h2>
+      <p class="viewer-caption" aria-live="polite"></p>
+      <p class="viewer-pitch"></p>
+      <ul class="stack viewer-stack"></ul>
+      <div class="viewer-links"></div>
+      <div class="viewer-thumbs"></div>
+    </div>
+    <button class="viewer-close" type="button" aria-label="Close viewer"><span aria-hidden="true">×</span></button>
+  </div>
+</dialog>
+<script type="application/json" id="viewer-data">{"finboy":{"name":"Finboy","no":"BOY–01","cat":"Mobile & Desktop","color":"violet","pitch":"A native Jellyfin client with offline downloads that fit a storage budget, a Media3 player and optional Jellyseerr requests. It comes with a squishy jellyfish design.","stack":["Kotlin","Jetpack Compose","Media3"],"license":"MIT","platform":"Android · Android TV","repo":"https://github.com/boydotdev/finboy","live":null,"cta":{"label":"Download APK (v0.6.0)","href":"https://github.com/boydotdev/finboy/releases/latest"},"page":"/finboy/","shots":[{"src":"/assets/screenshots/finboy/home-dark.webp","w":646,"h":1400,"caption":"Home in the Abyss theme"},{"src":"/assets/screenshots/finboy/home-light.webp","w":646,"h":1400,"caption":"Home in the Milk theme"},{"src":"/assets/screenshots/finboy/detail-movie.webp","w":646,"h":1400,"caption":"Movie detail: resume, download, tracks"},{"src":"/assets/screenshots/finboy/downloads-quality.webp","w":646,"h":1400,"caption":"Download quality with size and free space up front"},{"src":"/assets/screenshots/finboy/audio-now-playing.webp","w":646,"h":1400,"caption":"Now playing: 10/30 s skips, sleep timer, queue"},{"src":"/assets/screenshots/finboy/requests-discover.webp","w":646,"h":1400,"caption":"Jellyseerr discover and requests"},{"src":"/assets/screenshots/finboy/player-landscape.webp","w":1600,"h":739,"caption":"Video player with chapter ticks and Skip Intro"},{"src":"/assets/screenshots/finboy/fin-mascot.webp","w":646,"h":1400,"caption":"Fin, the mascot, in four moods"}]}}</script>
+<script src="/assets/js/site.js?v=8af586fc8c" defer></script>
+</body>
+</html>
